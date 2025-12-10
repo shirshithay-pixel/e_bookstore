@@ -1,0 +1,24 @@
+{
+  "name": "my-project",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/shirshithay-pixel/e-bookstore#readme",
+  "bugs": {
+    "url": "https://github.com/shirshithay-pixel/e-bookstore/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shirshithay-pixel/e-bookstore.git"
+  },
+  "license": "ISC",
+  "author": "ebookstore",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
